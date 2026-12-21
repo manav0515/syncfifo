@@ -1,4 +1,3 @@
-# Synchronous-FIFO-RTL-to-GDSII-Flow
 # Synchronous FIFO: RTL-to-GDSII Flow
 
 A complete RTL-to-GDSII implementation of a **Synchronous FIFO** using an ASIC design flow. This project demonstrates the complete physical design process—from RTL design and logic synthesis to floorplanning, placement, clock tree synthesis (CTS), routing, signoff, and final synthesis outputs.
