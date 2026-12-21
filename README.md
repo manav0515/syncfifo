@@ -1,17 +1,17 @@
 # Synchronous-FIFO-RTL-to-GDSII-Flow
-# 🚀 Synchronous FIFO: RTL-to-GDSII Flow
+# Synchronous FIFO: RTL-to-GDSII Flow
 
 A complete RTL-to-GDSII implementation of a **Synchronous FIFO** using an ASIC design flow. This project demonstrates the complete physical design process—from RTL design and logic synthesis to floorplanning, placement, clock tree synthesis (CTS), routing, signoff, and final synthesis outputs.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 A Synchronous FIFO (First-In First-Out) is a memory buffer where both read and write operations are controlled by the same clock. This project implements the FIFO in Verilog and takes it through the complete ASIC implementation flow.
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Verilog HDL
 - Synopsys Design Compiler (DC)
@@ -21,7 +21,7 @@ A Synchronous FIFO (First-In First-Out) is a memory buffer where both read and w
 
 ---
 
-# 📂 Repository Structure
+# Repository Structure
 
 ```
 Synchronous-FIFO-RTL-to-GDSII-Flow
@@ -67,7 +67,7 @@ Synchronous-FIFO-RTL-to-GDSII-Flow
 
 ---
 
-# 🔄 ASIC Design Flow
+# ASIC Design Flow
 
 ```
 RTL Design
@@ -99,7 +99,7 @@ Mapped Netlist & Reports
 
 ---
 
-# 📊 Reports Generated
+# Reports Generated
 
 - Area Report
 - Timing Report
@@ -109,7 +109,7 @@ Mapped Netlist & Reports
 
 ---
 
-# 📷 Physical Design Stages
+# Physical Design Stages
 
 ### Floorplanning
 ![](Images/floorplanning.png)
@@ -137,7 +137,7 @@ Mapped Netlist & Reports
 
 ---
 
-# 📁 Outputs
+# Outputs
 
 The generated synthesis outputs include:
 
@@ -146,7 +146,7 @@ The generated synthesis outputs include:
 
 ---
 
-# ▶️ How to Run
+# How to Run
 
 1. Perform RTL synthesis using `dc.tcl`.
 2. Run ICC2 physical design scripts sequentially:
@@ -162,9 +162,9 @@ The generated synthesis outputs include:
 
 ---
 
-# 👨‍💻 Author
+# Author
 
-**Tirth Bavaliya**
+**Manav P. Prajapati**
 
 Electronics & Communication Engineering (ECE)
 
